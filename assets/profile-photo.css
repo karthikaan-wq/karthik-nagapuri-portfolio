@@ -1,0 +1,43 @@
+.hero-art {
+  aspect-ratio: 16 / 10;
+}
+
+.art-frame {
+  inset: 0;
+  border-radius: 1.5rem;
+  transform: none;
+}
+
+.art-frame img {
+  object-position: 56% center;
+  transform: none;
+}
+
+.hero-art:hover .art-frame img {
+  transform: scale(1.025);
+}
+
+.custom-cursor-ring {
+  transition:
+    left 0.12s ease-out,
+    top 0.12s ease-out,
+    width 0.18s,
+    height 0.18s,
+    background 0.18s,
+    border-color 0.18s,
+    transform 0.12s ease-out;
+}
+
+.custom-cursor.is-pressed {
+  transform: translate(-50%, -50%) scale(0.7);
+}
+
+.custom-cursor-ring.is-pressed {
+  transform: translate(-50%, -50%) scale(0.82);
+}
+
+.art-orbit,
+.art-caption,
+.art-index {
+  display: none;
+}
